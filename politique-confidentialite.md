@@ -1,6 +1,6 @@
 # Politique de confidentialité — KOVA
 
-**Dernière mise à jour : 8 octobre 2026**
+**Dernière mise à jour : 3 novembre 2026**
 
 KOVA est une application d'entraînement qui combine musculation et course à
 pied, avec un coach assisté par intelligence artificielle.
@@ -98,7 +98,7 @@ allergies déclarées, consommation d'eau.
 
 **Uniquement si tu l'autorises explicitement**, et uniquement en lecture :
 sommeil, variabilité de la fréquence cardiaque, fréquence cardiaque au repos,
-dépense énergétique, nombre de pas, VO2max, séances et pesées.
+dépense énergétique, nombre de pas, séances et pesées.
 
 Tu peux révoquer cette autorisation à tout moment dans les réglages d'iOS.
 KOVA **n'écrit jamais** dans l'app Santé.

@@ -165,7 +165,7 @@ HOW TO TEST
 2. Accueil (Home): tap "Démarrer" on today's session, then tick the sets.
 3. Coach tab: type a message, or press and hold the microphone to dictate. Example: "Que manger avant ma séance ?"
 4. Nutrition tab: search a food or scan a barcode.
-5. Profil > Connexions: optionally connect Apple Health. Read-only (e.g. workouts, weight, sleep, heart rate, HRV, VO2 max); the app never writes to Apple Health.
+5. Profil > Connexions: optionally connect Apple Health. Read-only (e.g. workouts, weight, sleep, heart rate, HRV); the app never writes to Apple Health.
 6. Account deletion: Profil > Mes données > Supprimer mon compte.
 
 THIRD-PARTY SERVICES

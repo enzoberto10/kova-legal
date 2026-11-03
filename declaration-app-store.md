@@ -45,7 +45,7 @@ Pour chaque type de données, Apple demande trois choses :
 
 | Type | Collecté | Lié | Justification |
 |---|---|---|---|
-| **Santé** | Oui | Oui | Poids, fréquence cardiaque au repos et maximale, sommeil, variabilité cardiaque, VO2max — `src/store/useStore.ts`, `src/services/healthSync.ts` |
+| **Santé** | Oui | Oui | Poids, fréquence cardiaque au repos et maximale, sommeil, variabilité cardiaque — `src/store/useStore.ts`, `src/services/healthSync.ts` |
 | **Forme physique** | Oui | Oui | Séances, charges, répétitions, distances, allures, records — `prLog`, `runLog`, `workoutHistory` |
 
 **Usage à déclarer : « Fonctionnalité de l'app »** uniquement.
