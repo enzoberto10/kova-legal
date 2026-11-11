@@ -1,6 +1,6 @@
 # Politique de confidentialité — KOVA
 
-**Dernière mise à jour : 3 novembre 2026**
+**Dernière mise à jour : 11 novembre 2026**
 
 KOVA est une application d'entraînement qui combine musculation et course à
 pied, avec un coach assisté par intelligence artificielle.
@@ -82,12 +82,22 @@ Prénom, âge, sexe, taille, poids de départ, niveau, objectif, nombre de séan
 par semaine, matériel disponible, moment d'entraînement préféré, blessures et
 limitations que tu déclares.
 
+Objectif chiffré, si tu en fixes un : une charge, un nombre de répétitions ou
+un temps de course, sa date, et tes objectifs passés (atteints, manqués,
+abandonnés ou remplacés).
+
 ### 3.2 Données de santé et de performance
 
 Séances réalisées : exercices, charges, répétitions, durée, effort ressenti.
 Sorties de course : distance, durée, allure. Records personnels. Pesées.
 Fréquence cardiaque au repos et maximale. Maximales de force (1RM).
 Auto-évaluation de mobilité.
+
+**Objectif de poids, uniquement si tu l'acceptes explicitement** : le poids
+que tu vises, sa date, et la date de ton accord. Il sert à comparer tes
+pesées à ta cible pour te dire où tu en es. Tu retires ton accord en
+abandonnant l'objectif : sa cible est alors effacée et ne rejoint pas tes
+objectifs passés.
 
 ### 3.3 Nutrition
 
@@ -146,7 +156,7 @@ reçoit que ce qui lui est nécessaire.
 
 | Prestataire | Ce qu'il reçoit | Pourquoi |
 |---|---|---|
-| **Anthropic** (États-Unis) | Ton contexte d'entraînement : prénom, âge, sexe, objectif, niveau, blessures, séances récentes, records, tendance de poids, données de récupération si tu les as autorisées, et le contenu de tes messages | Produire les réponses du coach |
+| **Anthropic** (États-Unis) | Ton contexte d'entraînement : prénom, âge, sexe, objectif, niveau, blessures, séances récentes, records, tendance de poids, ton objectif chiffré (cible, date et écart), données de récupération si tu les as autorisées, et le contenu de tes messages | Produire les réponses du coach |
 | **OpenAI** (États-Unis) | L'enregistrement audio, quand tu dictes un message | Transcrire ta voix en texte |
 | **ElevenLabs** (États-Unis) | Le texte de la réponse du coach | Lire la réponse à voix haute |
 | **Open Food Facts** (France) | Le code-barres scanné, le nom que tu cherches quand tu lances une recherche de produits de marque, puis le code-barres du produit que tu choisis dans les résultats (pour lire sa portion) | Identifier le produit et ses valeurs nutritionnelles |
