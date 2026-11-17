@@ -67,7 +67,7 @@ UN COACH QUI TE RÉPOND ET QUI AGIT
 Écris-lui ou parle-lui. Il connaît ton programme et tes données, et il peut agir : adapter la séance du jour, réorganiser ta semaine, préparer les semaines qui mènent à ta course, enregistrer un nouveau record. Il peut aussi te répondre à voix haute.
 
 TA RÉCUPÉRATION, CHAQUE MATIN
-Connecte Apple Santé : KOVA lit ton sommeil, ta variabilité cardiaque et ta fréquence cardiaque au repos, et calcule un score de récupération. Nuit courte, fatigue ou charge qui grimpe trop vite : le coach te propose d'adapter ta séance.
+Connecte Apple Santé : KOVA lit ton sommeil, ta variabilité cardiaque et ta fréquence cardiaque au repos, et calcule un score de récupération. Nuit courte, variabilité cardiaque sous sa tendance ou coup de fatigue : KOVA te propose une séance allégée, que tu appliques ou non.
 
 PENDANT LA SÉANCE
 Charges et répétitions préremplies d'après tes séances précédentes, temps de repos annoncé à la voix, records détectés automatiquement. En course, tu coches tes segments un à un.

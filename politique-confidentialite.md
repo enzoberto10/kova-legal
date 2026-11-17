@@ -1,6 +1,6 @@
 # Politique de confidentialité — KOVA
 
-**Dernière mise à jour : 11 novembre 2026**
+**Dernière mise à jour : 16 novembre 2026**
 
 KOVA est une application d'entraînement qui combine musculation et course à
 pied, avec un coach assisté par intelligence artificielle.
@@ -99,6 +99,15 @@ pesées à ta cible pour te dire où tu en es. Tu retires ton accord en
 abandonnant l'objectif : sa cible est alors effacée et ne rejoint pas tes
 objectifs passés.
 
+**Forme du jour, uniquement si tu l'acceptes** : les jours d'entraînement,
+KOVA te demande comment tu te sens (en forme, comme d'habitude, à plat).
+Ta réponse sert seulement à te proposer une séance allégée. Elle reste sur
+ton téléphone le temps de ta décision et s'oublie à la fermeture de
+l'application : elle n'est **ni enregistrée, ni envoyée** à nos serveurs, au
+coach ou à un prestataire. KOVA garde ton accord ou ton refus, avec sa date.
+Si tu appliques la séance allégée, c'est elle qui est enregistrée, sans ta
+réponse. Tu retires ton accord dans **Profil**.
+
 ### 3.3 Nutrition
 
 Aliments enregistrés, quantités, objectifs caloriques, régime alimentaire,
@@ -109,6 +118,11 @@ allergies déclarées, consommation d'eau.
 **Uniquement si tu l'autorises explicitement**, et uniquement en lecture :
 sommeil, variabilité de la fréquence cardiaque, fréquence cardiaque au repos,
 dépense énergétique, nombre de pas, séances et pesées.
+
+Pour la variabilité de la fréquence cardiaque, KOVA lit les mesures des
+derniers jours afin de savoir si elle est sous sa tendance ; seul ce constat
+est gardé, pas les mesures. Avec ton sommeil, il peut te faire proposer une
+séance allégée.
 
 Tu peux révoquer cette autorisation à tout moment dans les réglages d'iOS.
 KOVA **n'écrit jamais** dans l'app Santé.
