@@ -1,6 +1,6 @@
 # Politique de confidentialité — KOVA
 
-**Dernière mise à jour : 16 novembre 2026**
+**Dernière mise à jour : 20 novembre 2026**
 
 KOVA est une application d'entraînement qui combine musculation et course à
 pied, avec un coach assisté par intelligence artificielle.
@@ -170,7 +170,7 @@ reçoit que ce qui lui est nécessaire.
 
 | Prestataire | Ce qu'il reçoit | Pourquoi |
 |---|---|---|
-| **Anthropic** (États-Unis) | Ton contexte d'entraînement : prénom, âge, sexe, objectif, niveau, blessures, séances récentes, records, tendance de poids, ton objectif chiffré (cible, date et écart), données de récupération si tu les as autorisées, et le contenu de tes messages | Produire les réponses du coach |
+| **Anthropic** (États-Unis) | Ton contexte d'entraînement : prénom, âge, sexe, objectif, niveau, blessures, séances récentes, records, tendance de poids, ton objectif chiffré (cible, date et écart), totaux nutritionnels du jour et nombre de jours à l'objectif de protéines, données de récupération si tu les as autorisées, et le contenu de tes messages | Produire les réponses du coach |
 | **OpenAI** (États-Unis) | L'enregistrement audio, quand tu dictes un message | Transcrire ta voix en texte |
 | **ElevenLabs** (États-Unis) | Le texte de la réponse du coach | Lire la réponse à voix haute |
 | **Open Food Facts** (France) | Le code-barres scanné, le nom que tu cherches quand tu lances une recherche de produits de marque, puis le code-barres du produit que tu choisis dans les résultats (pour lire sa portion) | Identifier le produit et ses valeurs nutritionnelles |
