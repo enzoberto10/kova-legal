@@ -13,6 +13,11 @@ s'adressent à l'équipe d'Apple.
 Les limites de caractères sont celles d'App Store Connect ; les textes ont été
 comptés.
 
+**Section 3 (TestFlight) revue le 23/12/2026 sur la build 139.** Les sections 1 et 2
+datent de la build 93 : à revoir avant la soumission à l'App Store. La description
+promet notamment des réponses à voix haute, coupées depuis
+(`src/config/features.ts`), et les captures montrent l'ancien design.
+
 ---
 
 ## 1. Informations sur l'app
@@ -125,19 +130,35 @@ KOVA est un coach de musculation et de course à pied, avec un coach IA qui conn
 contact.bertolami@gmail.com
 ```
 
-### À tester (build 96)
+### À tester (build 139)
 ```
 Merci de tester KOVA !
 
+AVANT TOUT — Sauvegarde ton compte : Profil, bouton Réglages en haut à droite, Mes données, « Continuer avec Apple ». Sans ça, désinstaller l'app efface tes séances.
+
 1. INSCRIPTION — Est-ce clair ? Trop long ? Une question te manque ?
-2. SÉANCE — Depuis l'Accueil, démarre la séance du jour et valide tes séries. En course, coche tes segments.
-3. COACH — Écris-lui, ou maintiens le micro pour lui parler. Demande-lui d'alléger ta séance, de passer à 4 séances par semaine ou d'enregistrer un record.
-4. APPLE SANTÉ — Profil → Connexions. Le lendemain matin, regarde ton score de récupération sur l'Accueil.
-5. NUTRITION — Cherche un aliment, scanne un code-barres, ajoute un repas. Les valeurs sont-elles justes ?
+2. SÉANCE — Depuis l'Accueil, touche « Démarrer la séance » et valide tes séries. En course, coche tes segments. Les charges proposées te semblent-elles justes ?
+3. PLAN — Regarde ta semaine. Déplace une séance, ou crée la tienne.
+4. COACH — Écris-lui, ou maintiens le micro pour lui parler. Demande-lui d'alléger ta séance ou de passer à 4 séances par semaine. Limite : 15 messages par jour.
+5. APPLE SANTÉ — Profil → Réglages → Connexions. Le lendemain matin, regarde « Ta forme » sur l'Accueil.
+6. NUTRITION — Cherche un aliment, scanne un code-barres, ajoute un repas. Les valeurs sont-elles justes ?
 
-Nouveau dans ce build : tout est en français, coach compris, avec les nombres à la française (« 82,5 kg », « 2 761 kcal ») ; le gainage et les exercices de maintien se comptent en secondes ; au bout des 4 semaines d'un cycle, l'Accueil et le Plan te proposent de lancer le suivant.
+Déjà connu : si « Alléger la séance du jour » ne donne rien dans le Coach, c'est un échec que l'app n'annonce pas encore. Réessaie, c'est corrigé dans la prochaine version.
 
-Un bug, une incompréhension, une bonne surprise ? Réponds via TestFlight (capture d'écran + commentaire) ou écris à contact.bertolami@gmail.com.
+KOVA ne remplace ni un médecin ni un diététicien. En cas de douleur, arrête la séance.
+
+Un bug, une incompréhension, une bonne surprise ? Fais une capture d'écran et partage-la via TestFlight, ou écris à contact.bertolami@gmail.com.
+```
+
+### Message pour inviter (à envoyer avec le lien public)
+```
+Salut ! Je développe KOVA, une app de coaching muscu et course avec un coach IA, et j'aimerais ton avis. C'est gratuit.
+
+1. Installe TestFlight, l'app d'Apple pour les versions de test.
+2. Ouvre ce lien sur ton iPhone (iOS 16.4 ou plus récent) : [lien]
+3. Au premier lancement, sauvegarde ton compte : Profil, Réglages, Mes données, « Continuer avec Apple ».
+
+C'est une version de test : il reste des défauts, et c'est justement eux que je cherche. Dis-moi tout, même les détails.
 ```
 
 ### Informations pour la revue de la bêta
@@ -156,23 +177,22 @@ Email : contact.bertolami@gmail.com
 ```
 KOVA is a strength training and running coach with an AI assistant. The app is in French only.
 
-NO SIGN-IN REQUIRED. An anonymous account is created on first launch. Sign in with Apple is optional (Profil > Mes données > Sauvegarder mon compte) and only backs up the account.
+NO SIGN-IN REQUIRED. An anonymous account is created on first launch. Sign in with Apple is optional (Profil > Réglages > Mes données > Sauvegarder mon compte) and only backs up the account.
 
 NO PURCHASES. All features are free during early access. This build contains no in-app purchase.
 
 HOW TO TEST
 1. Onboarding (1 to 2 minutes): pick a sport ("Musculation", "Course à pied" or "Les deux"), a goal and a level.
-2. Accueil (Home): tap "Démarrer" on today's session, then tick the sets.
+2. Accueil (Home): tap "Démarrer la séance" on today's session, then tick the sets.
 3. Coach tab: type a message, or press and hold the microphone to dictate. Example: "Que manger avant ma séance ?"
 4. Nutrition tab: search a food or scan a barcode.
-5. Profil > Connexions: optionally connect Apple Health. Read-only (e.g. workouts, weight, sleep, heart rate, HRV); the app never writes to Apple Health.
-6. Account deletion: Profil > Mes données > Supprimer mon compte.
+5. Profil > Réglages > Connexions: optionally connect Apple Health. Read-only (e.g. workouts, weight, sleep, heart rate, HRV); the app never writes to Apple Health.
+6. Account deletion: Profil > Réglages > Mes données > Supprimer mon compte.
 
 THIRD-PARTY SERVICES
 Called through our backend (Supabase); no API key is shipped in the app:
 - Anthropic Claude: coach replies
 - OpenAI Whisper: speech-to-text when the user dictates
-- ElevenLabs: spoken coach replies
 Called from the app: Open Food Facts (barcode and branded food lookup).
 No advertising, no tracking, no data sold.
 
