@@ -1,6 +1,6 @@
 # Politique de confidentialité — KOVA
 
-**Dernière mise à jour : 20 novembre 2026**
+**Dernière mise à jour : 23 décembre 2026**
 
 KOVA est une application d'entraînement qui combine musculation et course à
 pied, avec un coach assisté par intelligence artificielle.
@@ -23,7 +23,7 @@ survolé.
   transmet certaines données à des prestataires techniques. Ils sont tous
   nommés plus bas.
 - Tu peux **exporter** toutes tes données, ou **supprimer ton compte**, à tout
-  moment, depuis l'application : **Profil → Mes données**.
+  moment, depuis l'application : **Profil → Réglages → Mes données**.
 
 ---
 
@@ -49,7 +49,7 @@ prénom. Tu peux mettre ce que tu veux.
 
 ### 2.1 Rattacher ton identifiant Apple (facultatif)
 
-Depuis **Profil → Mes données**, tu peux rattacher ton identifiant Apple à ce
+Depuis **Profil → Réglages → Mes données**, tu peux rattacher ton identifiant Apple à ce
 compte anonyme. C'est la seule façon de le retrouver après avoir perdu ou
 changé de téléphone.
 
@@ -225,9 +225,9 @@ opposition.
 Deux d'entre eux s'exercent **directement dans l'application**, sans avoir à
 nous écrire ni à attendre :
 
-- **Portabilité et accès** — Profil → Mes données → *Exporter*. Tu obtiens un
+- **Portabilité et accès** — Profil → Réglages → Mes données → *Exporter*. Tu obtiens un
   fichier JSON contenant l'intégralité de ce que KOVA détient sur toi.
-- **Effacement** — Profil → Mes données → *Supprimer mon compte*. L'effacement
+- **Effacement** — Profil → Réglages → Mes données → *Supprimer mon compte*. L'effacement
   est immédiat et définitif.
 
 Pour les autres droits, écris-nous à l'adresse indiquée au point 1.

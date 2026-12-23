@@ -15,7 +15,7 @@ blessure, consulte un professionnel de santé. Urgence : **15** ou **112**.
 
 Non. KOVA crée un compte anonyme au premier lancement : ni email ni mot de
 passe. Pour ne pas perdre tes données en changeant d'iPhone, rattache-le à ton
-identifiant Apple : **Profil → Mes données → Sauvegarder mon compte**.
+identifiant Apple : **Profil → Réglages → Mes données → Sauvegarder mon compte**.
 
 ### Comment retrouver mon compte sur un nouvel iPhone ?
 
@@ -24,14 +24,14 @@ avec le même identifiant Apple. Il faut avoir sauvegardé ton compte avant.
 
 ### Comment connecter l'app Santé ?
 
-**Profil → Connexions**. KOVA lit tes séances, ton poids, ton sommeil et ta
+**Profil → Réglages → Connexions**. KOVA lit tes séances, ton poids, ton sommeil et ta
 fréquence cardiaque pour adapter ton programme et mesurer ta récupération. Elle
 n'écrit jamais dans l'app Santé. Tu peux retirer l'accès à tout moment dans
 Réglages → Santé → Accès aux données et appareils → KOVA.
 
 ### Comment exporter ou supprimer mes données ?
 
-**Profil → Mes données**. L'export te donne un fichier avec tout ce que KOVA
+**Profil → Réglages → Mes données**. L'export te donne un fichier avec tout ce que KOVA
 conserve sur toi. La suppression efface ton compte et toutes tes données, sur
 ton téléphone et sur nos serveurs, de façon définitive.
 
